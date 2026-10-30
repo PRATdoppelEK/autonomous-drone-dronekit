@@ -1,6 +1,10 @@
 # Autonomous Drone Control — DroneKit & Python
 
-> MAVLink-based autonomous UAV control stack with real-time computer vision, GPS waypoint navigation, obstacle detection, and object tracking. Deployable on both SITL simulation and real hardware.
+> MAVLink-based autonomous UAV control stack with real-time computer vision, GPS waypoint navigation, obstacle cues, and object tracking. Tested in SITL simulation; hardware connection code (USB, telemetry radio, UDP) included.
+
+---
+
+> **📌 About this repo:** This is a showcase repo — write-up, architecture, and results only. The full implementation lives in a private core repo (kept private to protect the code and as a backup) and is available for a live walkthrough on request, e.g. in an interview.
 
 ---
 
@@ -8,7 +12,7 @@
 
 A modular Python framework for programming autonomous UAV behaviour — from low-level MAVLink communication and flight control, through to real-time perception using OpenCV. The system covers the full mission lifecycle: connect → arm → take off → navigate → perceive → track → return safely.
 
-Written to run on **both simulation (SITL/MAVProxy) and real hardware**, with a clean separation between flight control logic and perception modules.
+Tested on **SITL/MAVProxy simulation**, with the same code path prepared for real hardware and a clean separation between flight control logic and perception modules.
 
 ---
 
