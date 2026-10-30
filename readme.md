@@ -119,7 +119,7 @@ Triggers RTL mode and monitors descent to safe auto-land. Disarms vehicle and cl
 ### Install dependencies
 
 ```bash
-pip install dronekit opencv-python numpy pymavlink
+pip install dronekit opencv-contrib-python numpy pymavlink   # contrib build provides the MOSSE tracker
 pip install dronekit-sitl  # for simulation only
 ```
 
